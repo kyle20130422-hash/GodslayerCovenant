@@ -1,0 +1,38 @@
+# Unreal Engine generated content
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.VC.db
+*.VC.VC.opendb
+*.opensdf
+*.sdf
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+*.DS_Store
+Thumbs.db
+
+# Build outputs and editor-generated files
+Build/
+Releases/
+*.log
+*.tmp
+*.bak
+*.orig
+*.patch
+
+# Local-only configuration and credentials
+.env
+.env.*
+!.env.example
+Config/Local*.ini
+Config/Secrets*.ini
+
+# OS/editor
+desktop.ini
