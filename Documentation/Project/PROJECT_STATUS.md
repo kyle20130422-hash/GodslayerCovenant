@@ -6,24 +6,32 @@
 
 ## Current status
 
-This is the initial repository foundation: project identity, collaboration rules, canon labels, story/lore records, asset workflow, and roadmap.
+Initial repository foundation and a minimal Unreal C++ project scaffold have been committed.
 
 - [x] Dedicated GitHub repository confirmed.
-- [x] Initial project README and agent instructions committed.
-- [ ] Local Unreal Engine 5.7.4 installation confirmed by user.
-- [ ] Unreal project scaffold and module targets created.
+- [x] Project README and root agent instructions committed.
+- [x] Cursor always-on project rule committed.
+- [x] Confirmed world/political facts and weapon rarity documented.
+- [x] Old story outline summarized and clearly labeled LEGACY / UNCONFIRMED.
+- [x] Original early project notes preserved verbatim in the archive folder.
+- [x] AI role split, Codex escalation template, Cursor first-inspection task, asset workflow, and local setup documented.
+- [x] Unreal 5.7 project descriptor, C++ module, Game target, Editor target, and basic config files committed.
+- [ ] User confirms local UE 5.7.4 installation and Visual Studio toolchain.
 - [ ] First clean C++ build on the user's PC.
 - [ ] Initial playable vertical slice.
-- [ ] Final character/animation/assets pipeline.
+- [ ] Prototype binary asset pack uploaded through Git LFS.
 
-No gameplay feature should be described as implemented until it exists in the repository and has been tested in Unreal 5.7.4.
+**Important verification boundary:** GitHub source presence is confirmed. UnrealBuildTool compilation, Editor launch, content import, and gameplay are not yet verified. Do not describe the project as compiled or playable until the user/local agent provides actual test evidence.
 
 ## Engine and implementation baseline
 
 - Unreal Engine 5.7.4.
+- Project descriptor EngineAssociation: `5.7`.
+- Target build settings: `BuildSettingsVersion.V6`.
+- Include order: `EngineIncludeOrderVersion.Unreal5_7`.
 - C++ owns reusable gameplay/runtime systems.
 - Blueprint owns designer-facing configuration, Animation Blueprints, UI layout, and level assembly where sensible.
-- Enhanced Input is the default input framework to evaluate.
+- Enhanced Input plugin is enabled; Input Actions and Mapping Context assets are not yet created.
 - Data Assets / Data Tables should carry tunable weapon, enemy, item, class, and ability data where appropriate.
 - Use Git LFS for large source assets and Unreal binary assets.
 
@@ -48,4 +56,9 @@ The user is the final authority. CONFIRMED rules are in:
 - `Documentation/World/SPECIES_AND_POLITICS.md`
 - `Documentation/Systems/WEAPON_RARITY.md`
 
-Older material is preserved in `Documentation/Archive/LEGACY_NOTES.md` and must not silently override current confirmed decisions.
+Older material is preserved in:
+- `Documentation/Archive/LEGACY_NOTES.md`
+- `Documentation/Archive/ORIGINAL_EARLY_NOTES.txt`
+- `Documentation/Story/MAIN_STORY_DRAFT.md`
+
+Legacy materials must not silently override current confirmed decisions.
