@@ -1,0 +1,21 @@
+---
+description: Always-on rules for the Godslayer Covenant Unreal project
+alwaysApply: true
+---
+
+# Godslayer Covenant — Cursor Rules
+
+Before editing, read root `AGENTS.md` and the design documents it references.
+
+- Engine target: Unreal Engine **5.7.4**. Do not change engine version.
+- ChatGPT is the lead architect and code/documentation author. Cursor is an auxiliary local tool; conserve usage and avoid duplicating complete code already committed by ChatGPT.
+- Codex is reserved for difficult cross-file implementation, Unreal compilation/debugging, and autonomous local tasks. Do not invoke or recommend Codex for routine edits.
+- The user is the final authority on lore and gameplay decisions.
+- Preserve the CONFIRMED / LEGACY / UNCONFIRMED / PROPOSAL / OPEN labels. Never turn old AI-generated notes into canon without approval.
+- Confirmed Dragon Clan and legacy Dragonkin must remain separate until the user decides otherwise.
+- Before changes, inspect repository status and current files. Never discard user edits.
+- Keep reusable gameplay logic in modular C++ and expose safe tuning/configuration through UPROPERTY / Blueprint where useful.
+- Do not create empty placeholder assets or inflate file size.
+- Large binaries belong in Git LFS; do not commit Unreal-generated Binaries, Intermediate, Saved, or DerivedDataCache directories.
+- Do not claim code compiles or works in Unreal unless UE 5.7.4 was actually used to build/test it.
+- After edits, summarize exact files, tests run, results, and unresolved issues.
