@@ -25,6 +25,10 @@
 10. [資產包清單](Documentation/Assets/ASSET_PACK_MANIFEST.md)
 11. [開發路線圖](Documentation/Roadmap.md)
 12. [舊企劃封存](Documentation/Archive/LEGACY_NOTES.md)
+13. [每週任務總表](Documentation/Development/Weekly/AGENT_PROGRESS.md)
+14. [本週任務 Cycle 01](Documentation/Development/Weekly/CYCLE-01_2027-01-01_to_01-07.md)
+15. [Cursor 本週任務](Documentation/Development/Weekly/CURSOR_REPORT_TEMPLATE.md)
+16. [Codex 本週任務](Documentation/Development/Weekly/CODEX_REPORT_TEMPLATE.md)
 
 ## Unreal 專案骨架
 
