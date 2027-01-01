@@ -59,3 +59,25 @@ The user's goal is to conserve Cursor and especially Codex usage. ChatGPT should
 - Manual Unreal Editor test:
 - Known issues:
 - Commit / branch / PR:
+
+
+## Weekly task tracking protocol
+
+- Weekly assignments are stored under `Documentation/Development/Weekly/`.
+- The current assignment is identified by `AGENT_PROGRESS.md` and the current cycle file.
+- Cursor and Codex must execute only their named tasks and update the Markdown checkboxes after actual completion.
+- A checkbox may be checked only when the report includes evidence: exact command/output, relevant file path, commit SHA, and test result where applicable.
+- If blocked, do not check the task. Change the status to BLOCKED and record the exact blocker and evidence.
+- Cursor must finish and push its report before Codex starts if the cycle defines that order.
+- Both agents must work on the explicitly named weekly branch; do not push these task changes directly to main.
+- The agents must push their report and progress-board updates to GitHub. Local-only checkboxes are invisible to ChatGPT.
+- At the end of each cycle, ChatGPT reads the remote progress board, both reports, and branch diff; it then updates the task state and prepares the next cycle according to the actual evidence.
+- ChatGPT does not silently monitor the repository in the background. The user can ask for a progress review at any time; the next weekly plan is based on the latest pushed state.
+
+### Current cycle
+
+- Cycle: `CYCLE-01_2027-01-01_to_01-07.md`
+- Shared branch: `agents/week-01-foundation`
+- Cursor first: static review only, no runtime code edits.
+- Codex second: UE 5.7.4 local Editor-target build; minimal scaffold fixes only if an actual compile error proves they are needed.
+- Status board: `AGENT_PROGRESS.md`
